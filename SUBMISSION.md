@@ -1,10 +1,10 @@
 # SUBMISSION.md
 
 **Submission Header:** Problem 4 – AI Voice Agent Safety & Invariant Verification  
-**Candidate Name:** [Full Name]  
-**Institution & Roll Identifier:** [College Name | Roll Number]  
-**GitHub Repository Link:** [URL]  
-**Target Commit Hash:** [Exact 7-to-40 character SHA]  
+**Candidate Name:** Potti Mokshagna  
+**Institution & Roll Identifier:** Vellore Institute of Technology, Amaravathi | 23BCE9782  
+**GitHub Repository Link:** https://github.com/POTTI-MOKSHAGNA/yubi-challenge-voxguard  
+**Target Commit Hash:** See `git rev-parse HEAD` on `main`  
 
 ## 1. Problem Definition
 Financial enterprises deploying autonomous voice agents at ~100,000 daily calls cannot rely on manual QA to detect policy breaches, PII leaks, or unauthorised loan guarantees. VoxGuard provides continuous, automated, explainable invariant verification and contextual compliance auditing across voice-call transcripts.
